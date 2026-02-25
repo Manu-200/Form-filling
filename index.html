@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI-assisted Form Filling</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>AI-assisted Form Filling</h1>
+      
+    </header>
+
+    <section class="form-section" id="formCard">
+      <h2>Application Form</h2>
+      <div class="form-group">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" placeholder="e.g. Alice Kumar">
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="e.g. alice@example.com">
+      </div>
+      <div class="form-group">
+        <label for="phone">Phone</label>
+        <input type="text" id="phone" placeholder="e.g. +91 98xxxx">
+      </div>
+      <div class="row">
+        <div class="form-group col">
+          <label for="city">City</label>
+          <input type="text" id="city" placeholder="City">
+        </div>
+        <div class="form-group col">
+          <label for="state">State</label>
+          <input type="text" id="state" placeholder="State">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="notes">Summary / Notes</label>
+        <textarea id="notes" rows="4" placeholder="Add notes here..."></textarea>
+      </div>
+    </section>
+
+    <section class="controls-section">
+      <h3>Controls</h3>
+      <div class="buttons">
+        <button id="loadSample">Load Sample JSON</button>
+        <button id="autoFill">Auto-fill Form</button>
+        <button id="exportPdf">Export to PDF</button>
+        <button id="clearForm" class="btn-danger">Clear</button>
+      </div>
+      <label for="jsonInput">Paste JSON here:</label>
+      <textarea id="jsonInput" rows="8" placeholder="Paste your JSON here..."></textarea>
+      <p class="note">Supported keys: <code>fullName</code>, <code>email</code>, <code>phone</code>, <code>city</code>, <code>state</code>, <code>notes</code></p>
+    </section>
+
+    <section class="info-section">
+      <h3>Notes</h3>
+     
+    </section>
+
+    
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
